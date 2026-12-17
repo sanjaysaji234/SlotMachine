@@ -1,0 +1,4 @@
+repository "SlotMachine/SlotMachine@13469413440328@cloud"
+  path "/"
+    br "/main"
+    co "/main"
