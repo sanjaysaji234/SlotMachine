@@ -21,7 +21,7 @@ The player starts with an initial coin balance, pulls the 2D slot machine lever 
 - `BetManager.cs` - Manages player balance, bet selection UI, reward payouts, and game restart state.
 - `AudioManager.cs` - Plays looping background music, spin reeling audio, and outcome sound effects via dedicated `AudioSource` components.
 
-##WebBuild
+## WebBuild
 
 Web build of the project is available on the folder named Build
 
