@@ -25,6 +25,20 @@ The player starts with an initial coin balance, pulls the 2D slot machine lever 
 
 Web build of the project is available on the folder named Build
 
+1. Start a local HTTP server of the build folder from the terminal:
+
+   paste this in the terminal: python -m http.server 8000
+
+2. Open your browser and navigate to:
+
+   http://localhost:8000
+
+### Note
+Do not open the index.html file directly, as Unity WebGL
+requires an HTTP server to load its game files correctly.
+
+To stop the server, press Ctrl+C in the terminal.
+
 ## Built With
 
 - Unity `6000.6.0f1` (2D URP)
